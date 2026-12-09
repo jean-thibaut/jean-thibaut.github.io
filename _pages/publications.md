@@ -1,20 +1,23 @@
 ---
-layout: archive
-title: "Publications"
+layout: single
 permalink: /publications/
+title: Publications
+description: "Journal articles, preprints and doctoral thesis by Jean Thibaut in mathematical physics and gravitational gauge theory."
 author_profile: true
 ---
+My work is available through [INSPIRE-HEP]({{ site.author.inspire }}) and [ORCID]({{ site.author.orcid }}). The lists below distinguish journal publications from preprints and my doctoral thesis.
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+## Peer-reviewed journal articles
 
-{% include base_path %}
+{% assign journal = site.data.research_outputs | where: "status", "journal" %}
+{% for item in journal %}{% include jt-output.html item=item %}{% endfor %}
 
-{% for post in site.preprints reversed %}
-  {% include archive-single_preprint.html %}
-{% endfor %}
+## Preprints
 
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% assign preprints = site.data.research_outputs | where: "status", "preprint" %}
+{% for item in preprints %}{% include jt-output.html item=item %}{% endfor %}
+
+## Doctoral thesis
+
+{% assign theses = site.data.research_outputs | where: "status", "thesis" %}
+{% for item in theses %}{% include jt-output.html item=item %}{% endfor %}

@@ -1,59 +1,52 @@
 ---
-layout: archive
-title: "CV"
+layout: single
 permalink: /cv/
+title: "Curriculum vitae"
+description: "Academic background, research contributions and scientific activities of Jean Thibaut."
 author_profile: true
 redirect_from:
   - /resume
 ---
+**Jean Thibaut, PhD — Mathematical Physics**
 
-{% include base_path %}
+{% assign cv_file = site.static_files | where: "path", "/files/CV_Jean_Thibaut_EN.pdf" | first %}
+{% if cv_file %}
+<div class="jt-actions"><a class="jt-button jt-primary" href="{{ cv_file.path | relative_url }}">Download academic CV (English, PDF)</a></div>
+{% else %}
+For a full academic CV, please [contact me by email](mailto:{{ site.author.email }}).
+{% endif %}
 
-Education
-======
-* B.S. in GitHub, GitHub University, 2012
-* M.S. in Jekyll, GitHub University, 2014
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
+## Education and research background
 
-Work experience
-======
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+**PhD in Mathematical Physics, 2025**  
+Aix-Marseille Université — Centre de Physique Théorique (CPT), Marseille, France.  
+Geometry, Physics and Symmetries group.
 
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+Thesis: *Cartan geometry, characteristic classes, Lie algebroids: Applications to gravity and the BRST formalism*. [Full thesis (HAL)](https://hal.science/tel-05434467v1).
 
-Publications
-======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Research interests
+
+Cartan geometry, gravitation, characteristic classes, geometric gauge theories, Lie algebroids and groupoids, generalized connections, symmetry breaking, BRST/BV and higher gauge structures. See my [research programme]({{ '/research/' | relative_url }}).
+
+## Selected journal publications
+
+{% assign journal = site.data.research_outputs | where: "status", "journal" %}
+{% for item in journal %}
+- [{{ item.title }}]({{ item.doi }}). {{ item.authors }}. *{{ item.reference }}*.
+{% endfor %}
+
+[Full publication list]({{ '/publications/' | relative_url }})
+
+## Scientific activities
+
+Research seminars in France, Germany and Estonia, and conference presentations in Strasbourg and Göttingen. See [talks]({{ '/talks/' | relative_url }}) and [scientific activities]({{ '/events/' | relative_url }}) for details.
+
+## Research networks
+
+- [CaLISTA (CA21109)](https://www.cost.eu/actions/CA21109/)
+- [BridgeQG (CA23130)](https://www.cost.eu/actions/CA23130/)
+- [CosmoVerse (CA21136)](https://www.cost.eu/actions/CA21136/)
+
+## Academic profiles
+
+[ORCID]({{ site.author.orcid }}) · [INSPIRE-HEP]({{ site.author.inspire }}) · [ResearchGate]({{ site.author.researchgate }})
