@@ -25,11 +25,3 @@ group :jekyll_plugins do
   gem 'jekyll-sitemap'
   gem 'hawkins'
 end
-# Compatibility with Ruby 3.4 and later
-gem "csv"
-gem "bigdecimal"
-gem "webrick"
-gem "base64"
-gem "logger"
-gem "ostruct"
-gem "mutex_m"
