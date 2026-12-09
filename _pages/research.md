@@ -21,7 +21,7 @@ Related work: [topological gravity]({{ '/preprints/Gravity_as_a_topological_gaug
 
 ## 2. Geometric gauge theories and symmetry breaking {#gauge}
 
-Lie algebroids provide a natural language for gauge theories, linking differential geometry and Lie algebraic structures. My doctoral work investigates generalized connections obtained by relaxing the splitting condition in the Atiyah short exact sequence. This introduces additional algebraic degrees of freedom alongside an ordinary connection and modifies the corresponding curvature and invariant actions.
+Lie algebroids provide a natural language for gauge theories. Atiyah Lie algebroids notably allow to take into account the gauge symmetries and diffeomorphisms of the manifold via a single mathematical object. My doctoral work investigates generalized connections obtained by relaxing the splitting condition in the Atiyah short exact sequence. This introduces additional algebraic degrees of freedom alongside an ordinary connection and modifies the corresponding curvature and invariant actions.
 
 **Results.** The framework developed in my thesis relates generalized gauge connections to Higgs-type sectors and the BRST formalism. It also provides a way of translating constructions in gravitational gauge theory into the language of Lie algebroids.
 
