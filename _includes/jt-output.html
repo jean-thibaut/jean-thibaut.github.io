@@ -1,0 +1,12 @@
+<article class="jt-output" itemscope itemtype="https://schema.org/ScholarlyArticle">
+  <h3 class="jt-output-title"><a href="{{ include.item.url | relative_url }}" itemprop="url"><span itemprop="name">{{ include.item.title | escape }}</span></a></h3>
+  <p class="jt-authors">{{ include.item.authors }}</p>
+  <p class="jt-reference">{{ include.item.reference }}</p>
+  <p class="jt-summary" itemprop="description">{{ include.item.summary }}</p>
+  <p class="jt-links">
+    {% if include.item.doi %}<a href="{{ include.item.doi }}" itemprop="sameAs">Journal / DOI</a>{% endif %}
+    {% if include.item.arxiv %}<a href="{{ include.item.arxiv }}">arXiv</a>{% endif %}
+    {% if include.item.manuscript %}<a href="{{ include.item.manuscript }}">Manuscript</a>{% endif %}
+    {% if include.item.bibtex %}<a href="{{ include.item.bibtex | relative_url }}" download>BibTeX</a>{% endif %}
+  </p>
+</article>

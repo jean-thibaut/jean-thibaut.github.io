@@ -1,0 +1,25 @@
+/* Additive styling: existing AcademicPages layout, fonts, and responsive navigation remain. */
+:root { --jt-ink: #20394c; --jt-accent: #245c83; --jt-muted: #52616c; --jt-rule: #d5dfe6; --jt-pale: #f5f8fa; }
+.page__content a, .archive a { color: var(--jt-accent); text-underline-offset: .15em; }
+.page__content h2, .archive h2 { color: var(--jt-ink); margin-top: 1.65em; }
+.page__content h2[id] { scroll-margin-top: 2rem; }
+.jt-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.25rem 0 1.7rem; }
+.page__content .jt-button { display: inline-block; padding: .5em .9em; border: 1px solid var(--jt-accent); border-radius: 4px; font-size: .86em; font-weight: 600; text-decoration: none; line-height: 1.5; }
+.page__content .jt-primary { background: var(--jt-accent); color: #fff; }
+.jt-directions { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 12rem),1fr)); gap: .8rem; margin: .9rem 0 1.7rem; }
+.page__content .jt-direction { display: flex; flex-direction: column; gap: .45rem; padding: 1rem; border: 1px solid var(--jt-rule); border-top: 3px solid var(--jt-accent); border-radius: 4px; background: var(--jt-pale); text-decoration: none; color: var(--jt-ink); min-width: 0; }
+.jt-direction strong { line-height: 1.35; }
+.jt-direction span:not(.jt-kicker) { font-size: .86em; line-height: 1.55; color: var(--jt-muted); }
+.jt-kicker { color: var(--jt-muted); font-weight: 600; font-size: .74em; letter-spacing: .035em; }
+.jt-output, .jt-talk { padding: .9rem 0 1rem; border-bottom: 1px solid var(--jt-rule); }
+.jt-output h3, .jt-talk h3 { margin: 0 0 .35rem; font-size: 1.03em; line-height: 1.4; }
+.jt-output p, .jt-talk p { margin: .25rem 0; }
+.jt-output .jt-authors { font-size: .88em; }
+.jt-reference { color: var(--jt-muted); font-size: .83em; font-style: italic; }
+.jt-summary { font-size: .9em; }
+.jt-links { display: flex; flex-wrap: wrap; gap: .8rem; font-size: .83em; }
+.jt-news-item { display: grid; grid-template-columns: minmax(6rem, 8rem) 1fr; gap: .8rem; padding: .7rem 0; border-bottom: 1px solid var(--jt-rule); }
+.jt-news-item p { margin: .15rem 0 0; font-size: .88em; }
+.jt-sidebar-fields { font-size: .8em; line-height: 1.5; color: var(--jt-muted); }
+a:focus-visible, button:focus-visible { outline: 3px solid #92610b; outline-offset: 3px; }
+@media (max-width: 480px) { .jt-news-item { grid-template-columns: 1fr; gap: .25rem; } .jt-actions { gap: .45rem; } }

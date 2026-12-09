@@ -1,0 +1,38 @@
+- id: moving-geometries
+  status: journal
+  title: "Emergent, spacetime-dependent dark energy and gravitational coupling from moving geometries"
+  authors: Jean Thibaut
+  reference: "Classical and Quantum Gravity 43, 215026 (2026)"
+  summary: "Develops gravitational actions for moving Cartan geometries, in which local algebraic structure fields give rise to spacetime-dependent contributions to dark energy and gravitational coupling."
+  url: /preprints/EM_SP_DEP_DE_GC_MG
+  doi: https://doi.org/10.1088/1361-6382/aeb789
+  arxiv: https://arxiv.org/abs/2505.01312
+  bibtex: /files/thibaut-moving-geometries.bib
+- id: topological-gravity
+  status: journal
+  title: "Gravity as a deformed topological gauge theory"
+  authors: Jean Thibaut and Serge Lazzarini
+  reference: "Physical Review D 113, 024007 (2026)"
+  summary: "Constructs gravitational gauge actions from invariant polynomials and relates characteristic classes, gravitational dynamics, torsion and the cosmological constant."
+  url: /preprints/Gravity_as_a_topological_gauge_theory
+  doi: https://doi.org/10.1103/83y2-g7jt
+  arxiv: https://arxiv.org/abs/2403.05284
+  bibtex: /files/thibaut-lazzarini-topological-gravity.bib
+- id: non-abelian-frames
+  status: preprint
+  title: "Non-Abelian Frames and Dynamical Curvature-Torsion Mixing in Gravity"
+  authors: Jean Thibaut
+  reference: "Preprint (2026)"
+  summary: "Introduces non-Abelian frame fields in Cartan geometry and derives modified gravitational equations with dynamical curvature–torsion mixing."
+  url: /preprints/Non_abelian_tetrads
+  manuscript: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7361995
+  bibtex: /files/thibaut-nonabelian-frames.bib
+- id: thesis
+  status: thesis
+  title: "Cartan geometry, characteristic classes, Lie algebroids: Applications to gravity and the BRST formalism"
+  authors: Jean Thibaut
+  reference: "PhD thesis, Aix-Marseille Université (2025)"
+  summary: "Develops a geometric framework for gravitational gauge theories and generalized connections on Lie algebroids, with applications to the Higgs sector and BRST formalism."
+  url: /preprints/PhD_Thesis
+  manuscript: https://hal.science/tel-05434467v1
+  bibtex: /files/thibaut-thesis.bib
