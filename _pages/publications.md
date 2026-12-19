@@ -4,6 +4,8 @@ permalink: /publications/
 title: Publications
 description: "Journal articles, preprints and doctoral thesis by Jean Thibaut in mathematical physics and gravitational gauge theory."
 author_profile: true
+redirect_from:
+  - /preprints/
 ---
 My work is available through [INSPIRE-HEP]({{ site.author.inspire }}) and [ORCID]({{ site.author.orcid }}). The lists below distinguish journal publications from preprints and my doctoral thesis.
 
