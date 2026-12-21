@@ -5,7 +5,7 @@ title: "Geometry, gravity and gauge theories"
 description: "Jean Thibaut, researcher in mathematical physics: Cartan geometry, gravitation, Lie algebroids and geometric gauge theories."
 author_profile: true
 ---
-I am an independent researcher in mathematical physics working at the intersection of differential geometry, gravitation and gauge field theory. My research explores how gravitational dynamics, gauge interactions and symmetry-breaking mechanisms emerge from geometric and algebraic structures.
+I am an independent researcher in mathematical physics working at the intersection of differential geometry, gravitation and gauge theory. My research explores how gravitational dynamics, gauge interactions and symmetry-breaking mechanisms emerge from geometric and algebraic structures.
 
 I obtained my PhD in Mathematical Physics in 2025 at Aix-Marseille Université, within the Geometry, Physics and Symmetries group of the [Centre de Physique Théorique (CPT)](https://www.cpt.univ-mrs.fr/) in Marseille.
 
