@@ -42,6 +42,6 @@ I obtained my PhD in Mathematical Physics in 2025 at Aix-Marseille Université, 
 
 ## Scientific networks and contact
 
-I am a member of the COST Actions [CaLISTA](https://www.cost.eu/actions/CA21109/), [BridgeQG](https://www.cost.eu/actions/CA23130/) and [CosmoVerse](https://www.cost.eu/actions/CA21136/). I welcome discussions and collaborations across mathematical and theoretical physics, and am currently open to postdoctoral and other research opportunities.
+I am a member of the COST Actions [BridgeQG](https://www.cost.eu/actions/CA23130/) (WG1 and WG5), [THEORY-CHALLENGES](https://www.cost.eu/actions/CA22113/) (WG1 and WG2), and [COMETA](https://www.cost.eu/actions/CA22130/) (WG1). I also participated to the [CaLISTA](https://www.cost.eu/actions/CA21109/) and [CosmoVerse](https://www.cost.eu/actions/CA21136/) COST Actions. I welcome scientific discussions and collaborations across mathematical and theoretical physics, and am currently open to postdoctoral and other research opportunities.
 
 [Email](mailto:{{ site.author.email }}) · [ORCID]({{ site.author.orcid }}) · [INSPIRE-HEP]({{ site.author.inspire }})
