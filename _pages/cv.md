@@ -43,7 +43,7 @@ Research seminars in France, Germany and Estonia, and conference presentations i
 
 ## Research networks
 
-I am a member of the COST Actions [BridgeQG](https://www.cost.eu/actions/CA23130/) (WG1 and WG5), [THEORY-CHALLENGES](https://www.cost.eu/actions/CA22113/) (WG1 and WG2), and [COMETA](https://www.cost.eu/actions/CA22130/) (WG1). I was previously a member of [CaLISTA](https://www.cost.eu/actions/CA21109/) and [CosmoVerse](https://www.cost.eu/actions/CA21136/). I welcome scientific discussions and collaborations across mathematical and theoretical physics, and am currently open to postdoctoral and other research opportunities.
+I am a member of the COST Actions [BridgeQG](https://www.cost.eu/actions/CA23130/) (WG1 and WG5), [THEORY-CHALLENGES](https://www.cost.eu/actions/CA22113/) (WG1 and WG2), and [COMETA](https://www.cost.eu/actions/CA22130/) (WG1). I also participated to [CaLISTA](https://www.cost.eu/actions/CA21109/) and [CosmoVerse](https://www.cost.eu/actions/CA21136/). I welcome scientific discussions and collaborations across mathematical and theoretical physics, and am currently open to postdoctoral and other research opportunities.
 
 <!-- - [CaLISTA (CA21109)](https://www.cost.eu/actions/CA21109/)
 - [BridgeQG (CA23130)](https://www.cost.eu/actions/CA23130/)
